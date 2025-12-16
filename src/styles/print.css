@@ -1,0 +1,139 @@
+@media print {
+  /* Ocultar elementos innecesarios */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Configuración de página */
+  @page {
+    size: A4;
+    margin: 1cm;
+  }
+
+  /* Body y contenedor principal */
+  body {
+    margin: 0;
+    padding: 0;
+    background: white !important;
+  }
+
+  /* Contenedor del CV */
+  .cv-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  /* Evitar saltos de página en elementos */
+  .cv-section {
+    page-break-inside: avoid;
+  }
+
+  .experience-item,
+  .project-card,
+  .education-item {
+    page-break-inside: avoid;
+  }
+
+  /* Header del CV */
+  .cv-header {
+    page-break-after: avoid;
+  }
+
+  /* Ajustar imagen del perfil */
+  .profile-image {
+    max-width: 120px !important;
+    max-height: 120px !important;
+  }
+
+  /* Mejorar contraste de colores */
+  .text-slate-700,
+  .text-slate-600 {
+    color: #334155 !important;
+  }
+
+  .text-slate-800 {
+    color: #1e293b !important;
+  }
+
+  /* Badges de habilidades */
+  .skill-badge {
+    border: 1px solid #cbd5e1 !important;
+    background-color: #f1f5f9 !important;
+    color: #334155 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* Forzar colores de fondo en encabezado */
+  .cv-header-bg {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* Ajustar márgenes y espaciado */
+  .p-8,
+  .p-12 {
+    padding: 1rem !important;
+  }
+
+  .space-y-8 > * + * {
+    margin-top: 1.5rem !important;
+  }
+
+  .space-y-6 > * + * {
+    margin-top: 1rem !important;
+  }
+
+  /* Ajustar grid para proyectos */
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Links */
+  a {
+    color: #1e40af !important;
+    text-decoration: none !important;
+  }
+
+  /* Iconos */
+  svg {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* Ajustar fuentes para mejor legibilidad */
+  body {
+    font-size: 10pt !important;
+  }
+
+  h1 {
+    font-size: 22pt !important;
+  }
+
+  h2 {
+    font-size: 16pt !important;
+  }
+
+  h3 {
+    font-size: 13pt !important;
+  }
+
+  h4 {
+    font-size: 11pt !important;
+  }
+
+  /* Evitar que las sombras se vean mal en PDF */
+  * {
+    box-shadow: none !important;
+  }
+
+  /* Bordes visibles */
+  .border,
+  .border-b-2 {
+    border-color: #cbd5e1 !important;
+  }
+}
